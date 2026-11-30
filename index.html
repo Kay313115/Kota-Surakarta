@@ -1,126 +1,356 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Surakarta - Kota Budaya Spirit of Java | Wisata, Kuliner & Sejarah Solo</title>
-    <meta name="description" content="Jelajahi Kota Surakarta (Solo). Wisata Keraton, Kampung Batik Laweyan, Kuliner Nasi Liwet, Selat Solo, dan Itinerary 1 Hari di Solo.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Surakarta - Kota Budaya Spirit of Java | Wisata, Kuliner &amp; Sejarah Solo</title>
+  <meta name="description" content="Jelajahi Kota Surakarta (Solo): sejarah Keraton, Kampung Batik Laweyan, kuliner legendaris Nasi Liwet dan Selat Solo, hingga panduan itinerary 1 hari.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="jumbotron">
-        <h1>Surakarta</h1>
-        <p>Kota Budaya di provinsi Jawa Tengah, pusat peradaban Jawa dan pusat batik dunia</p>
-        <div class="hero-btn">
-            <a href="#Wisata" class="btn-putih">Jelajahi Wisata</a>
-            <a href="#Kuliner" class="btn-outline">Kuliner Khas Solo</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="hero-kicker">The Spirit of Java</span>
+      <h1>Surakarta</h1>
+      <p>Kota budaya di Provinsi Jawa Tengah, pusat peradaban Jawa, warisan keraton, dan sentra batik nusantara.</p>
+      <div class="hero-btn">
+        <a href="#Wisata" class="btn-primary">Jelajahi Wisata</a>
+        <a href="#Kuliner" class="btn-outline">Kuliner Khas Solo</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1745</b><span>Tahun Berdiri</span></div>
+        <div><b>5</b><span>Kecamatan</span></div>
+        <div><b>100+</b><span>Kuliner Legendaris</span></div>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="Navigasi utama">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">Surakarta</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <ul id="nav-menu">
+        <li><a href="#Sejarah">Sejarah</a></li>
+        <li><a href="#Geografis">Geografis</a></li>
+        <li><a href="#Wisata">Wisata</a></li>
+        <li><a href="#Kuliner">Kuliner</a></li>
+        <li><a href="#Itinerary">1 Hari di Solo</a></li>
+        <li><a href="#Transportasi">Akses</a></li>
+        <li>
+          <a href="https://www.dicoding.com/users/diki_dwi_nugroho62ne" target="_blank" rel="noopener noreferrer" class="nav-external">
+            Profil Dicoding <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div id="content">
+      <article id="Sejarah" class="card">
+        <div class="section-head">
+          <span class="section-tag"><i class="fas fa-landmark" aria-hidden="true"></i> Sejarah Kota</span>
+          <h2>Sejarah Surakarta</h2>
         </div>
-        <div class="hero-stats">
-            <div><b>1745</b><span>Berdiri</span></div>
-            <div><b>5</b><span>Kecamatan</span></div>
-            <div><b>100+</b><span>Kuliner Legendaris</span></div>
+        <div class="image-frame">
+          <img src="keraton.jpg" alt="Keraton Kasunanan Surakarta" class="featured-image" loading="lazy">
         </div>
+        <p>Kota Surakarta atau Solo didirikan oleh Sunan Pakubuwono II pada tanggal 17 Februari 1745. Sebelumnya, Keraton Mataram di Kartasura mengalami kehancuran akibat peristiwa Geger Pecinan pada tahun 1740. Setelah meninjau lokasi baru yang lebih strategis di tepi Sungai Bengawan Solo, dipilihlah Desa Sala sebagai pusat pemerintahan baru.</p>
+        <p>Sepuluh tahun berselang, Perjanjian Giyanti pada 1755 membagi Kerajaan Mataram menjadi Kasunanan Surakarta dan Kesultanan Yogyakarta. Dua tahun kemudian, lahir pula Kadipaten Mangkunegaran melalui Perjanjian Salatiga pada 1757.</p>
+      </article>
+
+      <article id="Geografis" class="card">
+        <div class="section-head">
+          <span class="section-tag"><i class="fas fa-map-location-dot" aria-hidden="true"></i> Kondisi Wilayah</span>
+          <h2>Geografis &amp; Iklim</h2>
+        </div>
+        <div class="image-frame">
+          <img src="bengawan_solo.jpg" alt="Aliran Sungai Bengawan Solo di Surakarta" class="featured-image" loading="lazy">
+        </div>
+        <p>Kota Surakarta berada di Provinsi Jawa Tengah dengan luas wilayah 44,04 km² pada ketinggian 92 hingga 105 meter di atas permukaan laut. Secara administratif, kota ini berbatasan dengan Kabupaten Karanganyar di sisi timur, Kabupaten Boyolali di sisi barat, serta Kabupaten Sukoharjo di sisi utara dan selatan.</p>
+        <p>Sebagai kota dataran rendah, Surakarta dilintasi oleh Sungai Bengawan Solo—sungai terpanjang di Pulau Jawa—dengan iklim tropis bersuhu rata-rata sekitar 23°C hingga 32°C sepanjang tahun.</p>
+
+        <div class="map-box">
+          <h3>Peta Titik Penting Surakarta</h3>
+          <div class="map-controls" id="map-controls">
+            <button type="button" class="map-chip active" data-spot="0">Keraton Surakarta</button>
+            <button type="button" class="map-chip" data-spot="1">Batik Laweyan</button>
+            <button type="button" class="map-chip" data-spot="2">Pasar Gede / Balong</button>
+            <button type="button" class="map-chip" data-spot="3">Stasiun Solo Balapan</button>
+          </div>
+          <div id="solo-map" class="solo-map" aria-label="Peta interaktif lokasi wisata di Surakarta"></div>
+        </div>
+      </article>
+
+      <article id="Wisata" class="card">
+        <div class="section-head">
+          <span class="section-tag"><i class="fas fa-compass" aria-hidden="true"></i> Destinasi Pilihan</span>
+          <h2>Wisata Ikonik Solo</h2>
+        </div>
+
+        <div class="wisata-list">
+          <section class="wisata-item">
+            <div class="image-frame">
+              <img src="laweyan.jpg" alt="Kawasan Wisata Kampung Batik Laweyan" class="featured-image" loading="lazy">
+            </div>
+            <div class="wisata-body">
+              <div class="wisata-top">
+                <h3>Kampung Batik Laweyan</h3>
+                <a class="map-link" href="https://maps.google.com/?q=Kampung+Batik+Laweyan+Surakarta" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-location-dot" aria-hidden="true"></i> Peta
+                </a>
+              </div>
+              <p>Kampung batik tertua di Indonesia yang memadukan lorong-lorong berarsitektur Jawa dan kolonial. Wisatawan dapat menyaksikan proses membatik tulis secara langsung hingga berburu kain batik khas Laweyan.</p>
+            </div>
+          </section>
+
+          <section class="wisata-item">
+            <div class="image-frame">
+              <img src="balong.jpg" alt="Taman Balong Kota Tua Solo" class="featured-image" loading="lazy">
+            </div>
+            <div class="wisata-body">
+              <div class="wisata-top">
+                <h3>Taman Balong Kota Tua</h3>
+                <a class="map-link" href="https://maps.google.com/?q=Pasar+Gede+Balong+Surakarta" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-location-dot" aria-hidden="true"></i> Peta
+                </a>
+              </div>
+              <p>Kawasan heritage di sekitar Pasar Gede yang menjadi salah satu ikon wisata malam favorit di Solo. Menjelang perayaan Imlek, kawasan ini dihiasi ribuan lampion yang memikat pengunjung.</p>
+            </div>
+          </section>
+
+          <section class="wisata-item">
+            <div class="image-frame">
+              <img src="museum.jpg" alt="Museum Keraton Kasunanan Surakarta" class="featured-image" loading="lazy">
+            </div>
+            <div class="wisata-body">
+              <div class="wisata-top">
+                <h3>Museum Keraton Surakarta</h3>
+                <a class="map-link" href="https://maps.google.com/?q=Museum+Keraton+Surakarta" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-location-dot" aria-hidden="true"></i> Peta
+                </a>
+              </div>
+              <p>Menyimpan beragam koleksi benda bersejarah milik Keraton Kasunanan Surakarta, mulai dari kereta kencana Kanjeng Kyai Garudayaksa, perangkat gamelan, hingga pusaka tradisional. Buka setiap hari kecuali Senin.</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article id="Kuliner" class="card">
+        <div class="section-head">
+          <span class="section-tag"><i class="fas fa-utensils" aria-hidden="true"></i> Cita Rasa Lokal</span>
+          <h2>Kuliner Khas Solo</h2>
+        </div>
+        <p class="section-intro">Empat sajian ikonik yang paling banyak diburu wisatawan saat berkunjung ke Solo:</p>
+        <div class="kuliner-grid">
+          <div class="kuliner-card">
+            <div class="kuliner-icon"><i class="fas fa-bowl-rice" aria-hidden="true"></i></div>
+            <h3>Nasi Liwet</h3>
+            <p>Nasi gurih santan dengan suwiran ayam, labu siam, dan areh kental. Sajian sarapan maupun makan malam legendaris.</p>
+            <div class="kuliner-meta">
+              <b>Rp 12.000 - 20.000</b>
+              <a href="https://maps.google.com/?q=Nasi+Liwet+Keprabon+Solo" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-location-dot" aria-hidden="true"></i> Keprabon, Solo
+              </a>
+            </div>
+          </div>
+
+          <div class="kuliner-card">
+            <div class="kuliner-icon"><i class="fas fa-utensils" aria-hidden="true"></i></div>
+            <h3>Selat Solo</h3>
+            <p>Hidangan bistik khas keraton dengan irisan daging sapi, kuah manis gurih, kentang goreng, dan sayuran segar.</p>
+            <div class="kuliner-meta">
+              <b>Rp 20.000 - 35.000</b>
+              <a href="https://maps.google.com/?q=Selat+Solo+Jl+Veteran" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-location-dot" aria-hidden="true"></i> Jl. Veteran, Solo
+              </a>
+            </div>
+          </div>
+
+          <div class="kuliner-card">
+            <div class="kuliner-icon"><i class="fas fa-mug-hot" aria-hidden="true"></i></div>
+            <h3>Timlo Solo</h3>
+            <p>Sup bening hangat berisi sosis Solo, telur pindang, serta potongan ati ampela yang ringan dan menyegarkan.</p>
+            <div class="kuliner-meta">
+              <b>Rp 15.000 - 25.000</b>
+              <a href="https://maps.google.com/?q=Timlo+Sastro+Pasar+Gede+Solo" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-location-dot" aria-hidden="true"></i> Pasar Gede, Solo
+              </a>
+            </div>
+          </div>
+
+          <div class="kuliner-card">
+            <div class="kuliner-icon"><i class="fas fa-cookie-bite" aria-hidden="true"></i></div>
+            <h3>Srabi Notosuman</h3>
+            <p>Serabi santan bertekstur lembut dengan pilihan rasa polos maupun taburan cokelat, cocok untuk oleh-oleh khas Solo.</p>
+            <div class="kuliner-meta">
+              <b>Rp 3.000 / pcs</b>
+              <a href="https://maps.google.com/?q=Srabi+Notosuman+Solo" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-location-dot" aria-hidden="true"></i> Jl. Moh. Yamin
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="Itinerary" class="card">
+        <div class="section-head">
+          <span class="section-tag"><i class="fas fa-clock" aria-hidden="true"></i> Panduan Rute</span>
+          <h2>Itinerary 1 Hari di Solo</h2>
+        </div>
+        <p class="section-intro">Centang destinasi yang ingin Anda kunjungi untuk menyusun rencana perjalanan pribadi:</p>
+
+        <div class="itinerary-toolbar">
+          <span id="itinerary-count">0 dari 5 lokasi dipilih</span>
+          <button type="button" class="reset-btn" id="reset-itinerary">Reset pilihan</button>
+        </div>
+
+        <ol class="timeline" id="itinerary-list">
+          <li>
+            <label class="itinerary-check">
+              <input type="checkbox" value="07.00 WIB - Sarapan Nasi Liwet di Keprabon">
+              <div>
+                <span class="time-badge">07.00 WIB</span>
+                <strong>Sarapan Pagi di Keprabon</strong>
+                <p>Memulai hari dengan sepiring Nasi Liwet hangat khas Solo.</p>
+              </div>
+            </label>
+          </li>
+          <li>
+            <label class="itinerary-check">
+              <input type="checkbox" value="09.00 WIB - Wisata Keraton & Museum Keraton Surakarta">
+              <div>
+                <span class="time-badge">09.00 WIB</span>
+                <strong>Wisata Sejarah Keraton</strong>
+                <p>Menjelajahi kawasan Keraton Surakarta dan Museum Keraton sebelum matahari terik.</p>
+              </div>
+            </label>
+          </li>
+          <li>
+            <label class="itinerary-check">
+              <input type="checkbox" value="12.00 WIB - Makan Siang Selat Solo & Belanja di Pasar Klewer">
+              <div>
+                <span class="time-badge">12.00 WIB</span>
+                <strong>Kuliner Siang &amp; Belanja Batik</strong>
+                <p>Menikmati Selat Solo lalu berburu kain dan busana batik di Pasar Klewer.</p>
+              </div>
+            </label>
+          </li>
+          <li>
+            <label class="itinerary-check">
+              <input type="checkbox" value="15.00 WIB - Kampung Batik Laweyan & Kota Tua Balong">
+              <div>
+                <span class="time-badge">15.00 WIB</span>
+                <strong>Sore di Kampung Batik Laweyan &amp; Balong</strong>
+                <p>Berjalan santai menyusuri gang heritage Laweyan dan berfoto di Kota Tua Balong.</p>
+              </div>
+            </label>
+          </li>
+          <li>
+            <label class="itinerary-check">
+              <input type="checkbox" value="19.00 WIB - Wisata Malam Ngarsopuro & Oleh-oleh Srabi Notosuman">
+              <div>
+                <span class="time-badge">19.00 WIB</span>
+                <strong>Wisata Malam &amp; Oleh-oleh</strong>
+                <p>Menikmati suasana malam di koridor Ngarsopuro serta membeli Srabi Notosuman.</p>
+              </div>
+            </label>
+          </li>
+        </ol>
+
+        <div class="itinerary-actions">
+          <button type="button" class="btn-wa" id="share-itinerary">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i> Bagikan Rute ke WhatsApp
+          </button>
+          <a href="#Kuliner" class="btn-secondary">Lihat Daftar Kuliner</a>
+        </div>
+      </article>
+
+      <article id="Transportasi" class="card">
+        <div class="section-head">
+          <span class="section-tag"><i class="fas fa-route" aria-hidden="true"></i> Akses &amp; Mobilitas</span>
+          <h2>Cara Menuju &amp; Keliling Solo</h2>
+        </div>
+        <div class="transport-grid">
+          <div class="transport-item">
+            <i class="fas fa-train" aria-hidden="true"></i>
+            <div>
+              <strong>Kereta Api &amp; KRL</strong>
+              <p>Turun di Stasiun Solo Balapan (kereta jarak jauh &amp; KRL Jogja–Solo) atau Stasiun Purwosari.</p>
+            </div>
+          </div>
+          <div class="transport-item">
+            <i class="fas fa-bus" aria-hidden="true"></i>
+            <div>
+              <strong>Bus Antarkota</strong>
+              <p>Tiba di Terminal Tirtonadi yang terhubung langsung ke Stasiun Solo Balapan via skybridge.</p>
+            </div>
+          </div>
+          <div class="transport-item">
+            <i class="fas fa-motorcycle" aria-hidden="true"></i>
+            <div>
+              <strong>Transportasi Dalam Kota</strong>
+              <p>Tersedia bus Batik Solo Trans (tarif terjangkau Rp 3.700), becak wisata, hingga sewa motor sekitar Rp 60.000/hari.</p>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
 
-    <nav>
-        <ul>
-            <li><a href="#Sejarah">Sejarah</a></li>
-            <li><a href="#Geografis">Geografis</a></li>
-            <li><a href="#Wisata">Wisata</a></li>
-            <li><a href="#Kuliner">Kuliner</a></li>
-            <li><a href="#Itinerary">1 Hari di Solo</a></li>
-            <li><a href="https://www.dicoding.com/users/diki_dwi_nugroho62ne">Profile Dicoding</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <div id="content">
-            <article id="Sejarah" class="card">
-                <h2>Sejarah</h2>
-                <img src="keraton.jpg" alt="keraton kasunanan surakarta" class="featured-image">
-                <p>Kota Surakarta atau Solo didirikan oleh Sunan Pakubuwono II pada tanggal 17 Februari 1745. Awalnya keraton Mataram di Kartasura hancur akibat Geger Pecinan tahun 1740. Setelah mencari lokasi baru, Sunan Pakubuwono II memilih Desa Sala karena letaknya strategis di tepi Sungai Bengawan Solo.</p>
-                <p>Sepuluh tahun kemudian terjadi Perjanjian Giyanti tahun 1755 yang membagi Kerajaan Mataram menjadi Kasunanan Surakarta dan Kesultanan Yogyakarta. Kemudian pada tahun 1757 lahir pula Kadipaten Mangkunegaran melalui Perjanjian Salatiga.</p>
-            </article>
-
-            <article id="Geografis" class="card">
-                <h2>Geografis</h2>
-                <img src="bengawan_solo.jpg" alt="sungai bengawan solo" class="featured-image">
-                <p>Kota Surakarta terletak di Provinsi Jawa Tengah, tepatnya di bagian tengah Pulau Jawa. Kota Solo memiliki luas wilayah 44,04 km² dan berada pada ketinggian 92 - 105 meter di atas permukaan laut. Secara administratif berbatasan dengan Kabupaten Karanganyar di timur, Boyolali di barat, dan Sukoharjo di selatan dan utara.</p>
-                <p>Kota Solo merupakan kota dataran rendah yang dilintasi oleh Sungai Bengawan Solo, sungai terpanjang di Pulau Jawa. Iklim tropis dengan suhu rata-rata 23°C - 32°C.</p>
-            </article>
-
-            <article id="Wisata" class="card">
-                <h2>Wisata</h2>
-                <img src="laweyan.jpg" alt="wisata kampung batik laweyan" class="featured-image">
-                <p>Kampung Batik Laweyan adalah kampung batik tertua di Indonesia. Di tempat ini wisatawan dapat melihat langsung proses pembuatan batik tulis, membeli batik khas Laweyan, dan berfoto di rumah-rumah tua bergaya arsitektur Jawa dan Belanda.</p>
-                <section>
-                    <h3>Taman Balong Kota Tua</h3>
-                    <img src="balong.jpg" alt="Taman Balong" class="featured-image">
-                    <p>Kawasan Kota Tua Balong menjadi ikon wisata baru di Solo. Terutama saat perayaan Imlek, kawasan ini dihiasi ribuan lampion merah yang menjadikannya spot foto paling favorit wisatawan.</p>
-                </section>
-                <section>
-                    <h3>Museum Keraton Surakarta</h3>
-                    <img src="museum.jpg" alt="Museum Keraton" class="featured-image">
-                    <p>Museum Keraton Surakarta merupakan tempat penyimpanan benda-benda pusaka milik Keraton Kasunanan Surakarta. Di dalamnya ada kereta kencana Kanjeng Kyai Garudayaksa, gamelan, dan senjata tradisional. Buka setiap hari kecuali Senin.</p>
-                </section>
-            </article>
-
-            <article id="Kuliner" class="card">
-                <h2>Kuliner Khas Solo - Wajib Coba!</h2>
-                <p>Ke Solo belum lengkap kalau belum makan ini. Ini 4 yang paling dicari wisatawan:</p>
-                <div class="kuliner-grid">
-                    <div class="kuliner-card"><h3>🍚 Nasi Liwet</h3><p>Nasi gurih santan + ayam suwir + areh. Sarapan legendaris Solo.</p><b>Rp 12.000 - 20.000</b><span>Keprabon, Solo</span></div>
-                    <div class="kuliner-card"><h3>🥩 Selat Solo</h3><p>Steak versi Jawa, daging + kuah manis + sayur. Rasanya unik banget.</p><b>Rp 20.000 - 35.000</b><span>Jl. Veteran, Solo</span></div>
-                    <div class="kuliner-card"><h3>🍲 Timlo Solo</h3><p>Sup bening isi sosis Solo, telur, ati ampela. Hangat & ringan.</p><b>Rp 15.000 - 25.000</b><span>Pasar Gede</span></div>
-                    <div class="kuliner-card"><h3>🥞 Srabi Notosuman</h3><p>Serabi santan yang lembut, ada polos & coklat. Buat oleh-oleh wajib.</p><b>Rp 3.000 / pcs</b><span>Jl. Moh. Yamin</span></div>
-                </div>
-            </article>
-
-            <article id="Itinerary" class="card">
-                <h2>Itinerary 1 Hari di Solo</h2>
-                <p>Bingung mau kemana dulu? Ikutin rute ini, dijamin gak buang waktu:</p>
-                <div class="timeline">
-                    <p><b>07.00 - Pagi:</b> Sarapan Nasi Liwet di Keprabon</p>
-                    <p><b>09.00 - Pagi:</b> Keraton Surakarta + Museum Keraton</p>
-                    <p><b>12.00 - Siang:</b> Makan Siang Selat Solo + Belanja Batik di Pasar Klewer</p>
-                    <p><b>15.00 - Sore:</b> Kampung Batik Laweyan + Foto-foto di Balong</p>
-                    <p><b>19.00 - Malam:</b> Ngarsopuro Night Market + Srabi Notosuman buat oleh-oleh</p>
-                </div>
-                <a href="#Kuliner" class="btn-biru">Lihat Kulinernya Lagi</a>
-            </article>
-
-            <article id="Transportasi" class="card">
-                <h2>Cara Ke Solo</h2>
-                <p><b>🚆 Kereta:</b> Turun di Stasiun Solo Balapan / Purwosari</p>
-                <p><b>🚌 Bus:</b> Turun di Terminal Tirtonadi</p>
-                <p><b>🛵 Di Dalam Kota:</b> Naik Batik Solo Trans (Rp 3.700), becak, atau sewa motor Rp 60rb/hari</p>
-            </article>
+    <aside class="sidebar">
+      <article class="profile card">
+        <div class="profile-head">
+          <h2>Kota Surakarta</h2>
+          <p>Kota Budaya Spirit of Java</p>
+          <figure>
+            <img src="lambang_kota.png" alt="Lambang Kota Surakarta" width="160">
+            <figcaption>Lambang Resmi Kota Surakarta</figcaption>
+          </figure>
         </div>
+        <section class="profile-info">
+          <h3>Informasi Kota</h3>
+          <table>
+            <tr><th>Negara</th><td>Indonesia</td></tr>
+            <tr><th>Provinsi</th><td>Jawa Tengah</td></tr>
+            <tr><th>Hari Jadi</th><td>17 Februari 1745</td></tr>
+            <tr><th>Luas Total</th><td>44,04 km<sup>2</sup></td></tr>
+            <tr><th>Bahasa Daerah</th><td>Bahasa Jawa</td></tr>
+            <tr><th>Kode Telepon</th><td>+62 271</td></tr>
+          </table>
+        </section>
+      </article>
+    </aside>
+  </main>
 
-        <aside>
-            <article class="profile card">
-                <header>
-                    <h2>Kota Surakarta</h2>
-                    <p>Kota Budaya Spirit of Java</p>
-                    <figure><img src="lambang_kota.png" width="200"><figcaption>lambang</figcaption></figure>
-                </header>
-                <section>
-                    <h3>Informasi lainnya</h3>
-                    <table>
-                        <tr><th>Negara</th><td>Indonesia</td></tr>
-                        <tr><th>Hari Jadi</th><td>17 Februari 1745</td></tr>
-                        <tr><th>Luas Total</th><td>44.04 km<sup>2</sup></td></tr>
-                        <tr><th>Bahasa Daerah</th><td>Jawa</td></tr>
-                        <tr><th>Kode Telepon</th><td>+62 271</td></tr>
-                    </table>
-                </section>
-            </article>
-        </aside>
-    </main>
-    <footer><p>Belajar Dasar Pemrograman Web &#169; 2019, Dicoding Academy | Dibuat ulang oleh Diki Dwi Nugroho</p></footer>
-     <script src="script.js"></script>
+  <footer>
+    <p>Belajar Dasar Pemrograman Web &copy; 2019, Dicoding Academy | Dikembangkan oleh Diki Dwi Nugroho</p>
+  </footer>
+
+  <!-- Lightbox Foto -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau foto">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup pratinjau">
+      <i class="fas fa-xmark" aria-hidden="true"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="script.js"></script>
 </body>
 </html>
